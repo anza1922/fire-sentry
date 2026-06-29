@@ -1,0 +1,37 @@
+# Build output
+target/
+*.jar
+*.class
+
+# Maven
+dependency-reduced-pom.xml
+
+# IDE
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# App runtime
+logs/
+uploads/photos/
+exports/
+backups/
+
+# Temp / generated exports
+*.html
+*.pdf
+*.csv
+*.xlsx
+!src/**/*.html
+
+# Maven wrapper (keep if added)
+mvnw
+mvnw.cmd
+.mvn/
