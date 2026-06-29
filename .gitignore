@@ -35,3 +35,4 @@ backups/
 mvnw
 mvnw.cmd
 .mvn/
+src/main/resources/ai.properties
